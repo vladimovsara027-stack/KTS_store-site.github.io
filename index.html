@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KTS_store | Téléphones, ordinateurs et gaming à Treichville, Abidjan</title>
+<meta name="description" content="KTS_store, boutique d'appareils électroniques à Treichville (Marché Tecno, Immeuble Xiaomi) : téléphones, ordinateurs, gaming et accessoires. Commande sur WhatsApp.">
+<meta name="keywords" content="téléphone Abidjan, boutique électronique Treichville, ordinateur Abidjan, gaming Abidjan, KTS_store">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noir:#0a0a0a; --noir2:#141414; --noir3:#1e1e1e;
+  --or:linear-gradient(135deg,#a67c2e 0%,#f1d98a 50%,#c9a24d 100%);
+  --or1:#c9a24d; --or2:#f1d98a; --blanc:#fff; --gris:#b9b9b9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--noir);color:var(--blanc);line-height:1.6}
+h1,h2,h3{font-family:'Montserrat',sans-serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.container{width:min(1150px,92%);margin:auto}
+.gold{background:var(--or);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2a2a2a}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Montserrat';font-weight:800;font-size:1.3rem}
+.brand img{height:44px;width:auto;border-radius:6px}
+.brand .kt{display:grid;place-items:center;width:42px;height:42px;border-radius:8px;background:var(--or);color:#000;font-weight:800}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{font-weight:500;color:var(--gris);transition:.2s}
+nav a:hover{color:var(--or2)}
+.burger{display:none;background:none;border:0;color:var(--or2);font-size:1.8rem;cursor:pointer}
+
+/* Boutons */
+.btn{display:inline-block;padding:13px 26px;border-radius:12px;font-weight:600;border:0;cursor:pointer;transition:.25s;font-size:1rem}
+.btn-gold{background:var(--or);color:#000;position:relative;overflow:hidden}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,162,77,.35)}
+.btn-outline{border:1.5px solid var(--or1);color:var(--or2);background:transparent}
+.btn-outline:hover{background:rgba(201,162,77,.12)}
+
+/* Hero */
+.hero{position:relative;padding:90px 0 80px;overflow:hidden;
+  background:radial-gradient(circle at 80% 20%,rgba(201,162,77,.18),transparent 45%),var(--noir)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.12;
+  background-image:linear-gradient(var(--or1) 1px,transparent 1px),linear-gradient(90deg,var(--or1) 1px,transparent 1px);
+  background-size:60px 60px;mask-image:radial-gradient(circle at 70% 40%,#000,transparent 70%);-webkit-mask-image:radial-gradient(circle at 70% 40%,#000,transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--or1);color:var(--or2);padding:6px 14px;border-radius:999px;font-size:.85rem;margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;margin-bottom:18px}
+.hero p{color:var(--gris);font-size:1.1rem;margin-bottom:28px;max-width:560px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-visual{display:grid;place-items:center}
+.phone{width:210px;height:400px;border-radius:34px;border:3px solid var(--or1);background:#050505;position:relative;
+  transform:rotate(8deg);box-shadow:0 0 60px rgba(201,162,77,.25);display:grid;place-items:center}
+.phone::before{content:"";position:absolute;top:12px;width:70px;height:8px;border-radius:8px;background:#222}
+.wifi{font-size:3.2rem;filter:drop-shadow(0 0 12px #c9a24d)}
+
+/* Sections */
+section{padding:80px 0}
+.section-title{text-align:center;margin-bottom:46px}
+.section-title h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:10px}
+.section-title p{color:var(--gris)}
+.alt{background:var(--noir2)}
+
+/* Cartes */
+.grid{display:grid;gap:22px}
+.cats{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--noir3);border:1px solid #2b2b2b;border-radius:18px;padding:26px;transition:.3s}
+.card:hover{border-color:var(--or1);transform:translateY(-5px);box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.card .ico{font-size:2.4rem;margin-bottom:12px}
+.card h3{margin-bottom:6px;color:var(--or2)}
+.card p{color:var(--gris);font-size:.95rem}
+.feat{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+
+/* Produits */
+.tools{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-bottom:30px}
+.tools input,.tools select{background:var(--noir3);border:1px solid #333;color:#fff;padding:12px 16px;border-radius:12px;font-size:1rem;min-width:200px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:28px}
+.chip{padding:9px 18px;border-radius:999px;border:1px solid #333;background:transparent;color:var(--gris);cursor:pointer;font-weight:500;transition:.2s}
+.chip.active,.chip:hover{background:var(--or);color:#000;border-color:transparent}
+.products{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.product{background:var(--noir3);border:1px solid #2b2b2b;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.product:hover{border-color:var(--or1);transform:translateY(-4px)}
+.thumb{height:170px;display:grid;place-items:center;font-size:4rem;background:linear-gradient(135deg,#1a1a1a,#0d0d0d)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.pbody{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pbody small{color:var(--or1);text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
+.price{font-weight:700;font-size:1.1rem;margin-top:auto}
+.empty{text-align:center;color:var(--gris);padding:30px;display:none}
+
+/* Gaming */
+.gaming{background:radial-gradient(circle at 20% 50%,rgba(201,162,77,.16),transparent 50%),var(--noir)}
+.neon{text-shadow:0 0 18px rgba(241,217,138,.55)}
+
+/* Avis */
+.reviews{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.stars{color:var(--or2);margin-bottom:8px}
+.review p{font-style:italic;margin-bottom:10px}
+.review span{color:var(--gris);font-size:.9rem}
+
+/* CTA */
+.cta{text-align:center;background:var(--or);color:#000;border-radius:24px;padding:50px 24px}
+.cta h2{margin-bottom:10px}
+.cta .btn{background:#000;color:var(--or2);margin-top:18px}
+
+/* Contact */
+.contact-grid{grid-template-columns:1fr 1fr}
+.info li{list-style:none;margin-bottom:16px;display:flex;gap:12px}
+.info b{color:var(--or2)}
+form{display:grid;gap:14px}
+input,textarea{font-family:inherit}
+form input,form textarea{background:var(--noir3);border:1px solid #333;color:#fff;padding:13px 16px;border-radius:12px;font-size:1rem;width:100%}
+form textarea{min-height:120px;resize:vertical}
+.map{border:0;width:100%;height:260px;border-radius:16px;margin-top:20px;filter:grayscale(.3)}
+.socials{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.socials a{border:1px solid var(--or1);color:var(--or2);padding:8px 16px;border-radius:999px;font-size:.9rem}
+.socials a:hover{background:rgba(201,162,77,.12)}
+
+/* Footer */
+footer{border-top:1px solid #2a2a2a;padding:36px 0;text-align:center;color:var(--gris);font-size:.9rem}
+footer .brand{justify-content:center;margin-bottom:10px}
+
+/* WhatsApp flottant */
+.wa{position:fixed;right:18px;bottom:18px;z-index:100;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;
+  box-shadow:0 6px 22px rgba(37,211,102,.5);transition:.25s}
+.wa:hover{transform:scale(1.1)}
+.wa svg{width:34px;height:34px;fill:#fff}
+
+/* Animations */
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.show{opacity:1;transform:none}
+
+@media(max-width:820px){
+  .hero-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-visual{display:none}
+  .burger{display:block}
+  nav ul{position:absolute;top:70px;left:0;right:0;background:var(--noir2);flex-direction:column;padding:20px 5%;gap:16px;display:none;border-bottom:1px solid #2a2a2a}
+  nav ul.open{display:flex}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#accueil" class="brand">
+      <img src="logo.png" alt="Logo KTS_store" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      <span class="kt" style="display:none">KT</span>
+      <span class="gold">KTS_STORE</span>
+    </a>
+    <nav>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <ul id="menu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#produits">Produits</a></li>
+        <li><a href="#gaming">Gaming</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ACCUEIL -->
+<section class="hero" id="accueil">
+  <div class="container hero-grid">
+    <div>
+      <span class="tag">📍 Treichville · Marché Tecno</span>
+      <h1>Vente de <span class="gold">téléphones</span> et appareils high-tech à Abidjan</h1>
+      <p>Smartphones, ordinateurs, matériel gaming et accessoires. Produits de qualité, conseils d'experts et service rapide.</p>
+      <div class="hero-btns">
+        <a href="#produits" class="btn btn-gold">Voir les produits</a>
+        <a href="https://wa.me/2250566913171?text=Bonjour%20KTS_store%2C%20je%20souhaite%20passer%20commande." target="_blank" rel="noopener" class="btn btn-outline">Commander sur WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone"><span class="wifi">📶</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="section-title reveal"><h2>Nos <span class="gold">catégories</span></h2><p>Tout ce qu'il vous faut, au même endroit.</p></div>
+    <div class="grid cats">
+      <a href="#produits" class="card reveal" data-go="Téléphones"><div class="ico">📱</div><h3>Téléphones</h3><p>Xiaomi, Tecno, Samsung, iPhone et plus.</p></a>
+      <a href="#produits" class="card reveal" data-go="Ordinateurs"><div class="ico">💻</div><h3>Ordinateurs</h3><p>Portables et PC de bureau pour tous les usages.</p></a>
+      <a href="#produits" class="card reveal" data-go="Gaming"><div class="ico">🎮</div><h3>Gaming</h3><p>Consoles, manettes, casques et PC gamer.</p></a>
+      <a href="#produits" class="card reveal" data-go="Accessoires"><div class="ico">🎧</div><h3>Accessoires</h3><p>Écouteurs, chargeurs, coques, câbles.</p></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title reveal"><h2>Pourquoi choisir <span class="gold">KTS_store</span> ?</h2></div>
+    <div class="grid feat">
+      <div class="card reveal"><div class="ico">✅</div><h3>Produits de qualité</h3><p>Appareils neufs et vérifiés avant la vente.</p></div>
+      <div class="card reveal"><div class="ico">💰</div><h3>Prix compétitifs</h3><p>Des tarifs adaptés, négociés au plus juste.</p></div>
+      <div class="card reveal"><div class="ico">🧠</div><h3>Conseils d'experts</h3><p>On vous aide à choisir l'appareil qui vous convient.</p></div>
+      <div class="card reveal"><div class="ico">🚚</div><h3>Vente et livraison</h3><p>Achat en boutique ou commande via WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUITS -->
+<section class="alt" id="produits">
+  <div class="container">
+    <div class="section-title reveal"><h2>Nos <span class="gold">produits</span></h2><p>Cliquez sur « Commander » pour nous écrire directement sur WhatsApp.</p></div>
+    <div class="tools">
+      <input type="search" id="search" placeholder="🔍 Rechercher un produit...">
+      <select id="brand"><option value="">Toutes les marques</option></select>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="grid products" id="products"></div>
+    <p class="empty" id="empty">Aucun produit trouvé. Contactez-nous sur WhatsApp, nous cherchons pour vous !</p>
+  </div>
+</section>
+
+<!-- GAMING -->
+<section class="gaming" id="gaming">
+  <div class="container">
+    <div class="section-title reveal"><h2 class="neon">Zone <span class="gold">Gaming</span></h2><p>Consoles, manettes, casques et PC gamer pour jouer sans limite.</p></div>
+    <div class="grid cats">
+      <div class="card reveal"><div class="ico">🕹️</div><h3>Consoles</h3><p>PlayStation, Xbox et plus selon arrivage.</p></div>
+      <div class="card reveal"><div class="ico">🎮</div><h3>Manettes</h3><p>Manettes sans fil et accessoires de jeu.</p></div>
+      <div class="card reveal"><div class="ico">🎧</div><h3>Casques</h3><p>Casques gamer avec micro et son immersif.</p></div>
+      <div class="card reveal"><div class="ico">🖥️</div><h3>PC gamer</h3><p>Configurations puissantes pour tous les jeux.</p></div>
+    </div>
+    <p style="text-align:center;margin-top:30px"><a class="btn btn-gold" target="_blank" rel="noopener" href="https://wa.me/2250566913171?text=Bonjour%2C%20je%20cherche%20du%20mat%C3%A9riel%20gaming.">Demander le matériel gaming disponible</a></p>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section>
+  <div class="container">
+    <div class="section-title reveal"><h2>Avis <span class="gold">clients</span></h2><p>Exemples à remplacer par vos vrais avis.</p></div>
+    <div class="grid reviews">
+      <div class="card review reveal"><div class="stars">★★★★★</div><p>Service rapide et téléphone conforme à la commande.</p><span>— Client 1</span></div>
+      <div class="card review reveal"><div class="stars">★★★★★</div><p>Bons conseils pour choisir mon ordinateur.</p><span>— Client 2</span></div>
+      <div class="card review reveal"><div class="stars">★★★★★</div><p>Boutique sérieuse, je recommande.</p><span>— Client 3</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="container">
+    <div class="cta reveal">
+      <h2>Un appareil en tête ? Écrivez-nous !</h2>
+      <p>Réponse rapide sur WhatsApp.</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://wa.me/2250566913171">Discuter sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- A PROPOS -->
+<section class="alt" id="apropos">
+  <div class="container" style="max-width:780px;text-align:center">
+    <div class="section-title reveal"><h2>À propos de <span class="gold">KTS_store</span></h2></div>
+    <p class="reveal" style="color:var(--gris)">KTS_store est une boutique spécialisée dans la vente de téléphones, d'ordinateurs et d'appareils gamer, située à Treichville, au Marché Tecno (Immeuble Xiaomi). Notre objectif : vous proposer des appareils fiables, des conseils honnêtes et un service de proximité, en boutique comme en ligne.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-title reveal"><h2><span class="gold">Contact</span></h2><p>Venez nous voir ou écrivez-nous.</p></div>
+    <div class="grid contact-grid">
+      <div class="reveal">
+        <ul class="info">
+          <li>📞 <div><b>Téléphone / WhatsApp</b><br><a href="tel:+2250566913171">+225 05 66 91 31 71</a></div></li>
+          <li>📍 <div><b>Adresse</b><br>Treichville, Marché Tecno, Immeuble Xiaomi, Abidjan</div></li>
+          <li>🕘 <div><b>Horaires</b><br>Lundi - Samedi : 08h - 19h (à adapter)</div></li>
+        </ul>
+        <div class="socials">
+          <a href="https://www.tiktok.com/@kts_store" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.facebook.com/kts_store" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/kts_store" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <iframe class="map" loading="lazy" title="Carte KTS_store" src="https://www.google.com/maps?q=Marché+Tecno+Treichville+Abidjan&output=embed"></iframe>
+      </div>
+      <form class="reveal" id="form">
+        <input type="text" id="nom" placeholder="Votre nom" required>
+        <input type="tel" id="tel" placeholder="Votre numéro">
+        <textarea id="msg" placeholder="Votre message" required></textarea>
+        <button type="submit" class="btn btn-gold">Envoyer via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="brand"><span class="gold">KTS_STORE</span></div>
+    <p>Vente de téléphones, ordinateurs et appareils gamer · Treichville, Abidjan</p>
+    <p>© <span id="year"></span> KTS_store. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<a class="wa" target="_blank" rel="noopener" aria-label="WhatsApp" href="https://wa.me/2250566913171?text=Bonjour%20KTS_store%2C%20j%27ai%20une%20question.">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 6.900 0 12.600-5.600 12.600-12.500S22.900 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10 10 0 0 1-1.500-5.300C5.600 9.900 10.300 5.300 16 5.300s10.400 4.600 10.400 10.200S21.700 25.800 16 25.800zm5.700-7.500c-.3-.2-1.800-.9-2.100-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.400 8.400 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.2.200 2.100 3.300 5.200 4.500 2 .8 2.800.9 3.800.7.600-.1 1.800-.7 2.100-1.500.3-.7.300-1.300.2-1.500s-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+/* ===== MODIFIEZ ICI VOS PRODUITS =====
+   cat : Téléphones | Ordinateurs | Gaming | Accessoires
+   prix : nombre en FCFA (laissez 0 pour afficher "Prix sur demande")
+   img : nom d'une photo (ex: "images/xiaomi.jpg") ou "" pour une icône */
+const PRODUITS = [
+  {nom:"Xiaomi Redmi Note",   cat:"Téléphones",  marque:"Xiaomi",  prix:0, img:"", ico:"📱"},
+  {nom:"Tecno Camon",         cat:"Téléphones",  marque:"Tecno",   prix:0, img:"", ico:"📱"},
+  {nom:"Samsung Galaxy",      cat:"Téléphones",  marque:"Samsung", prix:0, img:"", ico:"📱"},
+  {nom:"iPhone",              cat:"Téléphones",  marque:"Apple",   prix:0, img:"", ico:"📱"},
+  {nom:"Ordinateur portable HP", cat:"Ordinateurs", marque:"HP",   prix:0, img:"", ico:"💻"},
+  {nom:"Ordinateur portable Dell", cat:"Ordinateurs", marque:"Dell", prix:0, img:"", ico:"💻"},
+  {nom:"Console de jeu",      cat:"Gaming",      marque:"Sony",    prix:0, img:"", ico:"🕹️"},
+  {nom:"Manette sans fil",    cat:"Gaming",      marque:"Sony",    prix:0, img:"", ico:"🎮"},
+  {nom:"Casque gamer",        cat:"Gaming",      marque:"Autre",   prix:0, img:"", ico:"🎧"},
+  {nom:"Écouteurs Bluetooth", cat:"Accessoires", marque:"Xiaomi",  prix:0, img:"", ico:"🎧"},
+  {nom:"Chargeur rapide",     cat:"Accessoires", marque:"Autre",   prix:0, img:"", ico:"🔌"},
+  {nom:"Coque de protection", cat:"Accessoires", marque:"Autre",   prix:0, img:"", ico:"🛡️"}
+];
+const WA = "2250566913171";
+const CATS = ["Tous","Téléphones","Ordinateurs","Gaming","Accessoires"];
+let cat = "Tous";
+
+const $ = s => document.querySelector(s);
+const fcfa = n => n ? new Intl.NumberFormat("fr-FR").format(n) + " FCFA" : "Prix sur demande";
+
+/* Filtres */
+const fBox = $("#filters");
+CATS.forEach(c=>{
+  const b = document.createElement("button");
+  b.className = "chip" + (c===cat?" active":"");
+  b.textContent = c;
+  b.onclick = () => setCat(c);
+  fBox.appendChild(b);
+});
+function setCat(c){
+  cat = c;
+  [...fBox.children].forEach(b=>b.classList.toggle("active", b.textContent===c));
+  render();
+}
+/* Marques */
+[...new Set(PRODUITS.map(p=>p.marque))].sort().forEach(m=>{
+  const o = document.createElement("option"); o.value = m; o.textContent = m; $("#brand").appendChild(o);
+});
+
+function render(){
+  const q = $("#search").value.trim().toLowerCase();
+  const m = $("#brand").value;
+  const list = PRODUITS.filter(p =>
+    (cat==="Tous" || p.cat===cat) &&
+    (!m || p.marque===m) &&
+    (!q || (p.nom+" "+p.marque+" "+p.cat).toLowerCase().includes(q))
+  );
+  $("#products").innerHTML = list.map(p => `
+    <article class="product">
+      <div class="thumb">${p.img ? `<img src="${p.img}" alt="${p.nom}" loading="lazy">` : p.ico}</div>
+      <div class="pbody">
+        <small>${p.cat} · ${p.marque}</small>
+        <h3>${p.nom}</h3>
+        <div class="price gold">${fcfa(p.prix)}</div>
+        <a class="btn btn-gold" target="_blank" rel="noopener"
+           href="https://wa.me/${WA}?text=${encodeURIComponent("Bonjour KTS_store, je suis intéressé par : " + p.nom)}">Commander</a>
+      </div>
+    </article>`).join("");
+  $("#empty").style.display = list.length ? "none" : "block";
+}
+$("#search").addEventListener("input", render);
+$("#brand").addEventListener("change", render);
+render();
+
+/* Cartes catégories -> filtre */
+document.querySelectorAll("[data-go]").forEach(a => a.addEventListener("click", () => setCat(a.dataset.go)));
+
+/* Menu mobile */
+$("#burger").onclick = () => $("#menu").classList.toggle("open");
+document.querySelectorAll("#menu a").forEach(a => a.onclick = () => $("#menu").classList.remove("open"));
+
+/* Formulaire -> WhatsApp */
+$("#form").addEventListener("submit", e => {
+  e.preventDefault();
+  const t = `Bonjour KTS_store, je suis ${$("#nom").value}${$("#tel").value ? " ("+$("#tel").value+")" : ""}.\n${$("#msg").value}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`, "_blank");
+});
+
+/* Animations au scroll */
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("show"); io.unobserve(e.target);} }), {threshold:.12});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+$("#year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
